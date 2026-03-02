@@ -1,0 +1,64 @@
+SUJET — Application Blog UI
+Next.js + DaisyUI
+Contexte
+Une startup souhaite créer une interface moderne de blog.
+Pour le moment, l’équipe veut uniquement un prototype UI/UX fonctionnel (Frontend
+uniquement).
+Aucune base de données ni API n’est demandée.
+Les données seront simulées en local (mock data).
+Objectifs pédagogiques
+Les étudiants devront :
+· Comprendre la structure d’un projet Next.js
+· Créer des composants réutilisables
+· Utiliser les hooks React (useState, useEffect)
+· Gérer des formulaires contrôlés
+· Appliquer les principes UI/UX modernes
+· Créer une interface responsive
+· Utiliser DaisyUI correctement
+I. Travail demandé
+Créer une application avec les pages suivantes :
+Page d’accueil
+· Navbar moderne
+· Hero section
+· Liste d’articles (cards stylisées)
+· Sidebar avec catégories
+Page détail article
+· Image de couverture
+· Titre
+· Auteur
+· Contenu
+· Section commentaires (UI uniquement)
+2ie - Développement Frontend
+2
+Page "Créer un article" (UI uniquement)
+· Formulaire complet :
+o Titre
+o Auteur
+o Contenu
+o Catégorie
+· Validation côté client
+· Message succès simulé
+II. Contraintes UI (DaisyUI obligatoire)
+Utiliser obligatoirement :
+· Navbar
+· Card
+· Modal
+· Alert
+· Button
+· Badge
+· Hero
+· Form control
+III. Concepts React obligatoires
+· useState
+· useEffect
+· Props
+· Composants réutilisables
+· Mapping de tableaux
+· Gestion d’événements
+· Formulaires contrôlés
+IV. Livrables
+· Projet Next.js complet
+· Code structuré (components / pages)
+· Design responsive
+· Explication des choix UX
+· Présentation orale (15 min)
